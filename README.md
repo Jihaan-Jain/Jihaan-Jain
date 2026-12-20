@@ -1,64 +1,56 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="640" alt="Jihaan Jain. Software engineer. I build tools for developers and the infrastructure they run on.">
+</picture>
 
-<img src="assets/hero.svg" width="100%" alt="Jihaan Jain: Software Engineer focused on AI systems and DevOps. ASCII portrait with a neofetch-style profile summary.">
+<br>
+<br>
+
+Most of what I build helps engineers answer one question faster: why did the pipeline fail, when will this volume fill up, is this vulnerability actually reachable? I like work that sits between machine learning and the systems it runs on.
+
+Currently an SDE Intern at Hyperface Technologies and a final-year Computer Science student at NIE Mysuru. Open to SDE and ML engineering roles.
 
 <br>
 
-<a href="https://www.linkedin.com/in/jihaan-jain"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:jainjihaan@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email"></a>&nbsp;&nbsp;<a href="https://github.com/Jihaan-Jain?tab=repositories"><img src="assets/btn-github.svg" height="44" alt="GitHub repositories"></a>&nbsp;&nbsp;<a href="https://leetcode.com/u/JIhaan_Jain_3277/"><img src="assets/btn-leetcode.svg" height="44" alt="LeetCode"></a>
+### Selected work
 
-</div>
+**[TRACE](https://github.com/Jihaan-Jain/TRACE_HPE)** · CI/CD failure intelligence  
+Reads Jenkins, GitHub Actions and GitLab logs, sorts each failure into one of 15 categories, finds similar past incidents and explains the likely root cause. Built during the HPE CPP internship.  
+`Python` `Sentence-BERT` `XGBoost` `GraphSAGE` `RAG`
 
-<br>
+**[InsightsHub](https://github.com/Jihaan-Jain/InsightsHub-An-Autonomous-DevSecOps-Vulnerability-Explainer-Auto-Remediation-Agent)** · Vulnerability triage by reachability  
+Checks whether vulnerable code is actually reachable before raising an alert, then tests a proposed fix in a network-isolated Docker sandbox. 84.2% F1, against 76.2% for a regex baseline.  
+`Python` `Tree-sitter` `FastAPI` `Docker`
 
-<img src="assets/h-about.svg" width="100%" alt="01 About">
+**[KubeStorage AI](https://github.com/Jihaan-Jain/AI-Powered-Kubernetes-Storage-Intelligence-System)** · Kubernetes storage analytics  
+Monitors persistent volumes, forecasts when they will fill, flags anomalies and suggests fixes. Mentored by Pure Storage.  
+`Python` `Kubernetes` `FAISS` `React`
 
-I'm a Computer Science undergraduate at **NIE Mysuru** (GPA 9.11) and a **Software Development Engineer Intern at Hyperface Technologies**. I like building systems that **turn noisy operational data into decisions engineers can act on**: why a pipeline failed, when a volume will fill, whether a CVE is actually reachable.
-
-- 🔭 **Building:** test-impact analysis, onboarding event tracking and the Google Pay × SBI Card integration backend at Hyperface
-- 🧠 **Interested in:** applied ML for developer tooling, RAG systems, graph neural networks, platform engineering
-- 🛡️ **Security:** Tech Lead of the OWASP NIE student chapter (ran a CTF for 150+ participants)
-- 🧩 **Problem solving:** 888 problems solved on [LeetCode](https://leetcode.com/u/JIhaan_Jain_3277/) (148 hard)
-- 🎯 **Looking for:** software and ML engineering roles where reliability and intelligence meet
-
-<br>
-
-<img src="assets/h-arsenal.svg" width="100%" alt="02 Technical arsenal">
-
-<img src="assets/arsenal.svg" width="100%" alt="Languages: Python, Java, JavaScript, TypeScript, C, SQL. Frontend: React, Vite, Tailwind. Backend: FastAPI, Spring Boot, Node.js, Express. AI/ML: PyTorch, TensorFlow, scikit-learn, XGBoost, Sentence-BERT, GraphSAGE, RAG, FAISS, Ollama, Hugging Face. Data: PostgreSQL, MySQL, MongoDB, Redis, SQLite. Cloud: AWS, Docker, Linux. DevOps: Kubernetes, Jenkins, GitHub Actions, Trivy.">
+**[candidate-transformer](https://github.com/Jihaan-Jain/eightfold)** · Multi-source identity resolution  
+Merges candidate records from ATS exports, CSVs, résumés and GitHub into one profile, keeping the source and confidence of every field. 1,263 tests, 91% coverage.  
+`Python` `Pydantic` `RapidFuzz` `pytest`
 
 <br>
 
-<img src="assets/h-journey.svg" width="100%" alt="03 Engineering journey">
+### Experience
 
-<img src="assets/journey.svg" width="100%" alt="Timeline: SDE Intern at Hyperface (2026 to now), HPE CPP project intern (Feb to Jul 2026), Pure Storage mentored project (Jan to Feb 2026), B.E. CSE at NIE Mysuru (2023 to 2027, GPA 9.11).">
+**Hyperface Technologies** · SDE Intern · Aug 2026 – present  
+Test-impact analysis, onboarding event tracking in React and Spring Boot, and backend work for the Google Pay × SBI Card integration.
 
-<br>
+**Hewlett Packard Enterprise** · CPP Project Intern · Feb – Jul 2026  
+Built TRACE, a root-cause engine for CI/CD failures.
 
-<img src="assets/h-projects.svg" width="100%" alt="04 Featured projects">
-
-<p align="center">
-<a href="https://github.com/Jihaan-Jain/TRACE_HPE"><img src="assets/card-trace.svg" width="49%" alt="TRACE: CI/CD failure intelligence"></a>
-<a href="https://github.com/Jihaan-Jain/InsightsHub-An-Autonomous-DevSecOps-Vulnerability-Explainer-Auto-Remediation-Agent"><img src="assets/card-insights.svg" width="49%" alt="InsightsHub: DevSecOps remediation agent"></a>
-<a href="https://github.com/Jihaan-Jain/AI-Powered-Kubernetes-Storage-Intelligence-System"><img src="assets/card-k8s.svg" width="49%" alt="KubeStorage AI: Kubernetes storage intelligence"></a>
-<a href="https://github.com/Jihaan-Jain/eightfold"><img src="assets/card-eightfold.svg" width="49%" alt="candidate-transformer: multi-source identity resolution"></a>
-</p>
-
-<p align="center"><sub>Also: <a href="https://github.com/Jihaan-Jain/Anvesham"><b>Anvesham</b></a>, a multilingual credit-card onboarding assistant with a MuRIL intent classifier and a deterministic underwriting engine.</sub></p>
+**NIE Mysuru** · B.E. Computer Science · 2023 – 2027  
+GPA 9.11. Tech Lead at OWASP NIE, where I ran a CTF for 150+ participants. Placement Coordinator.
 
 <br>
 
-<img src="assets/h-stats.svg" width="100%" alt="05 By the numbers">
+### Stack
 
-<img src="assets/numbers.svg" width="100%" alt="1,263 tests passing; 84.2% reachability F1; 15 failure classes; 9.11 GPA; 150+ CTF participants; 888 LeetCode problems solved">
-
-<p align="center"><sub>Project numbers come from running each project's own tests and benchmarks. The others come from my academic record and LeetCode (as of Dec 2026). My contribution graph is shown below.</sub></p>
+Python, Java, TypeScript, SQL · FastAPI, Spring Boot, React · PyTorch, scikit-learn, XGBoost · PostgreSQL, MongoDB, Redis · Docker, Kubernetes, AWS, GitHub Actions
 
 <br>
 
-<img src="assets/h-connect.svg" width="100%" alt="06 Connect">
+### Contact
 
-<div align="center">
-
-**Open to software and ML engineering opportunities.** The fastest way to reach me is [email](mailto:jainjihaan@gmail.com) or [LinkedIn](https://www.linkedin.com/in/jihaan-jain).
-
-</div>
+[jainjihaan@gmail.com](mailto:jainjihaan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jihaan-jain) · [LeetCode](https://leetcode.com/u/JIhaan_Jain_3277/)
