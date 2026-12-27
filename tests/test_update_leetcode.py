@@ -7,7 +7,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import update_leetcode as lc  # noqa: E402
 
 
-def payload(all_=10, easy=5, medium=3, hard=2, badges=None, contest=None):
+def badge(id_, name, category, icon, date):
+    return {"id": id_, "displayName": name, "category": category, "icon": icon, "creationDate": date}
+
+
+def payload(all_=10, easy=5, medium=3, hard=2, badges=None, contest=None, active=None):
     return {
         "data": {
             "matchedUser": {
@@ -19,7 +23,11 @@ def payload(all_=10, easy=5, medium=3, hard=2, badges=None, contest=None):
                         {"difficulty": "Hard", "count": hard},
                     ]
                 },
-                "badges": [{"displayName": n} for n in (badges or [])],
+                "badges": [
+                    b if isinstance(b, dict) else {"id": n, "displayName": b, "icon": "/x.png"}
+                    for n, b in enumerate(badges or [])
+                ],
+                "activeBadge": {"id": active} if active else None,
                 "userCalendar": {"streak": 7, "totalActiveDays": 40},
             },
             "userContestRanking": contest,
@@ -141,6 +149,68 @@ class UpdateHeroTest(unittest.TestCase):
         stats = lc.parse_stats("u", payload())
         with self.assertRaisesRegex(lc.StatsError, "found 0"):
             lc.update_hero("<text>nothing</text>", stats)
+
+
+GALLERY_BADGES = [
+    badge("1", "500 Days Badge", "SUBMISSION", "https://a/lg500.png", "2026-04-25"),
+    badge("2", "Annual Badge 2026", "ANNUAL", "https://a/2026.png", "2026-11-21"),
+    badge("3", "Nov LeetCoding Challenge", "DCC", "/static/images/badges/dcc-2026-11.png", "2026-11-30"),
+    badge("4", "Oct LeetCoding Challenge", "DCC", "/static/images/badges/dcc-2025-10.png", "2025-12-01"),
+    badge("5", "Knight", "CONTEST", "https://a/knight.png", "2026-01-01"),
+]
+
+
+class GalleryTest(unittest.TestCase):
+    def setUp(self):
+        self.stats = lc.parse_stats("u", payload(badges=GALLERY_BADGES, active="1"))
+        self.all_icons = {b.icon_file for b in self.stats.badges}
+
+    def test_relative_icon_urls_become_absolute(self):
+        dcc = [b for b in self.stats.badges if b.category == "DCC"][0]
+        self.assertEqual(dcc.icon_url, "https://leetcode.com/static/images/badges/dcc-2026-11.png")
+
+    def test_daily_challenge_label_uses_icon_month_and_year(self):
+        labels = {b.id: b.label for b in self.stats.badges}
+        self.assertEqual(labels["3"], "Nov 2026")
+        self.assertEqual(labels["4"], "Oct 2025")
+        self.assertEqual(labels["1"], "500 Days")
+
+    def test_groups_in_leetcode_order_with_counts(self):
+        html = lc.render_gallery(self.stats, self.all_icons)
+        order = [html.index(t) for t in ("Submission Days (1)", "Annual Medals (1)",
+                                         "Daily Challenge Medals (2)", "Other Badges (1)")]
+        self.assertEqual(order, sorted(order))
+
+    def test_daily_challenges_are_collapsed_and_newest_first(self):
+        html = lc.render_gallery(self.stats, self.all_icons)
+        self.assertIn("<details>", html)
+        self.assertLess(html.index("Nov 2026"), html.index("Oct 2025"))
+
+    def test_active_badge_is_marked(self):
+        self.assertIn("✅ Active", lc.render_gallery(self.stats, self.all_icons))
+
+    def test_badge_without_icon_file_is_skipped(self):
+        html = lc.render_gallery(self.stats, self.all_icons - {"5.png"})
+        self.assertNotIn("Knight", html)
+        self.assertNotIn("Other Badges", html)
+
+    def test_rows_hold_at_most_four_badges(self):
+        many = [badge(str(i), f"{i} Days Badge", "ANNUAL", "https://a/x.png", "2026-01-01")
+                for i in range(6)]
+        stats = lc.parse_stats("u", payload(badges=many))
+        html = lc.render_gallery(stats, {b.icon_file for b in stats.badges})
+        self.assertEqual(html.count("<tr>"), 2)
+
+    def test_readme_gallery_block_is_replaced_and_idempotent(self):
+        text = README + "<!-- LEETCODE-GALLERY:START -->\nold\n<!-- LEETCODE-GALLERY:END -->\n"
+        once = lc.update_readme(text, self.stats, self.all_icons)
+        self.assertNotIn("\nold\n", once)
+        self.assertIn("Annual Medals", once)
+        self.assertEqual(lc.update_readme(once, self.stats, self.all_icons), once)
+
+    def test_missing_gallery_markers_fail_loudly(self):
+        with self.assertRaisesRegex(lc.StatsError, "LEETCODE-GALLERY"):
+            lc.update_readme(README, self.stats, self.all_icons)
 
 
 if __name__ == "__main__":
