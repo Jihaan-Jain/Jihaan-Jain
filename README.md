@@ -11,8 +11,8 @@
 
 <p align="center">
   <!-- LEETCODE-BADGES:START -->
-  <a href="https://leetcode.com/u/JIhaan_Jain_3277/"><img src="https://img.shields.io/badge/LeetCode-899%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode: 899 solved"></a>
-  <a href="https://leetcode.com/u/JIhaan_Jain_3277/"><img src="https://img.shields.io/badge/Hard-150-EF4743?style=for-the-badge" alt="Hard: 150"></a>
+  <a href="https://leetcode.com/u/JIhaan_Jain_3277/"><img src="https://img.shields.io/badge/LeetCode-900%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode: 900 solved"></a>
+  <a href="https://leetcode.com/u/JIhaan_Jain_3277/"><img src="https://img.shields.io/badge/Hard-151-EF4743?style=for-the-badge" alt="Hard: 151"></a>
   <a href="https://leetcode.com/u/JIhaan_Jain_3277/"><img src="https://img.shields.io/badge/Contest-1596%20%C2%B7%20top%2025.3%25-6C47FF?style=for-the-badge" alt="Contest: 1596 · top 25.3%"></a>
   <a href="https://leetcode.com/u/JIhaan_Jain_3277/"><img src="https://img.shields.io/badge/Streak-61%20days-2EA44F?style=for-the-badge" alt="Streak: 61 days"></a>
   <a href="https://leetcode.com/u/JIhaan_Jain_3277/"><img src="https://img.shields.io/badge/Badges-500%20Days%20%C2%B7%20365%20Days%20%C2%B7%20Annual%202026-B8860B?style=for-the-badge" alt="Badges: 500 Days · 365 Days · Annual 2026"></a>
@@ -31,7 +31,7 @@
 - 💼 SDE Intern at **Hyperface**: test-impact analysis, onboarding event tracking in React and Spring Boot, and backend work for the Google Pay × SBI Card integration
 - 🔍 Built **[TRACE](https://github.com/Jihaan-Jain/TRACE_HPE)** at HPE, which classifies CI/CD failures and explains the likely root cause
 - 🛡️ Tech Lead at **OWASP NIE**, where I ran a CTF for 150+ participants
-- 🧩 Solving problems on [LeetCode](https://leetcode.com/u/JIhaan_Jain_3277/): <!--lc:solved-->899<!--/lc--> solved so far, on a <!--lc:streak-->61<!--/lc-->-day streak
+- 🧩 Solving problems on [LeetCode](https://leetcode.com/u/JIhaan_Jain_3277/): <!--lc:solved-->900<!--/lc--> solved so far, on a <!--lc:streak-->61<!--/lc-->-day streak
 - 🎯 Open to SDE and ML engineering roles
 
 ### 💼 Journey so far
@@ -60,7 +60,7 @@
 
 | 🧩 LeetCode solved | 🔥 Hard problems | 🏆 Contest rating | 🎓 GPA | 🛡️ CTF hosted |
 | :---: | :---: | :---: | :---: | :---: |
-| <!--lc:solved-->899<!--/lc--> | <!--lc:hard-->150<!--/lc--> | <!--lc:rating-->1596<!--/lc--> | 9.11 / 10 | 150+ participants |
+| <!--lc:solved-->900<!--/lc--> | <!--lc:hard-->151<!--/lc--> | <!--lc:rating-->1596<!--/lc--> | 9.11 / 10 | 150+ participants |
 
 <sub>LeetCode numbers refresh daily via GitHub Actions.</sub>
 
