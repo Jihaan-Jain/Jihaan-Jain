@@ -13,7 +13,7 @@
   <!-- LEETCODE-BADGES:START -->
   <a href="https://leetcode.com/u/JIhaan_Jain_3277/"><img src="https://img.shields.io/badge/LeetCode-902%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode: 902 solved"></a>
   <a href="https://leetcode.com/u/JIhaan_Jain_3277/"><img src="https://img.shields.io/badge/Hard-151-EF4743?style=for-the-badge" alt="Hard: 151"></a>
-  <a href="https://leetcode.com/u/JIhaan_Jain_3277/"><img src="https://img.shields.io/badge/Contest-1596%20%C2%B7%20top%2025.3%25-6C47FF?style=for-the-badge" alt="Contest: 1596 · top 25.3%"></a>
+  <a href="https://leetcode.com/u/JIhaan_Jain_3277/"><img src="https://img.shields.io/badge/Contest-1596%20%C2%B7%20top%2025.4%25-6C47FF?style=for-the-badge" alt="Contest: 1596 · top 25.4%"></a>
   <a href="https://leetcode.com/u/JIhaan_Jain_3277/"><img src="https://img.shields.io/badge/Streak-61%20days-2EA44F?style=for-the-badge" alt="Streak: 61 days"></a>
   <a href="https://leetcode.com/u/JIhaan_Jain_3277/"><img src="https://img.shields.io/badge/Badges-500%20Days%20%C2%B7%20365%20Days%20%C2%B7%20Annual%202026-B8860B?style=for-the-badge" alt="Badges: 500 Days · 365 Days · Annual 2026"></a>
 <!-- LEETCODE-BADGES:END -->
